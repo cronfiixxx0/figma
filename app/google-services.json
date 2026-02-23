@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "962279413252",
+    "project_id": "regrr-bb70b",
+    "storage_bucket": "regrr-bb70b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962279413252:android:018bc27cf2976d9ea5c751",
+        "android_client_info": {
+          "package_name": "com.example.figma"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5_OPUZAAjsrCoBDhLiQGck9D67HtV8GU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962279413252:android:6dcea89f8e6ab681a5c751",
+        "android_client_info": {
+          "package_name": "com.example.regii"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5_OPUZAAjsrCoBDhLiQGck9D67HtV8GU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962279413252:android:a6933f2c33f4c878a5c751",
+        "android_client_info": {
+          "package_name": "com.justmaxiz.figmaproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5_OPUZAAjsrCoBDhLiQGck9D67HtV8GU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
